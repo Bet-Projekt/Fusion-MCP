@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fusion-routing": {
+      "command": "C:\\Pfad\\Fusion-MCP\\.venv\\Scripts\\fusion-routing-mcp.exe",
+      "env": {"FUSION_MCP_TRANSPORT": "addin"}
+    }
+  }
+}

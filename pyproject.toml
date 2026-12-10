@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fusion-routing-mcp"
+version = "0.2.1"
+description = "Verified Bottom routing, collision inspection and transactional board replanning"
+requires-python = ">=3.12"
+dependencies = ["mcp==2.2.0", "numpy>=1.26", "shapely>=2.1,<3"]
+
+[project.scripts]
+fusion-routing-mcp = "fusion_mcp.routing_only:main"
+fusion-routing-install-addin = "fusion_mcp.routing_only:install_addin"
+
+[tool.setuptools.packages.find]
+where = ["offline", "server"]
+
+[tool.setuptools.package-data]
+fusion_mcp = ["addin/FusionElectronicsMCP/*.py", "addin/FusionElectronicsMCP/*.manifest", "data/*.json", "data/rules/*.edru", "data/stackups/*.estackup"]

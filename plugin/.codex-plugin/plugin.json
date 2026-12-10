@@ -1,0 +1,16 @@
+{
+  "name": "fusion-mcp",
+  "version": "0.2.1",
+  "description": "Fusion Electronics: Bottom-Leiterbahnen routen, Bauteile verschieben und drehen, mit Vorschau und DRC.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "fusion_mcp",
+    "shortDescription": "Platinen in Fusion routen und Bauteile platzieren",
+    "longDescription": "Prüft Kupferflächen, Abstände und unbeabsichtigte Kontakte. Routet auf Bottom, verschiebt Bauteile und erstellt vollständige Neupläne mit zustandsgebundener Vorschau. Kein automatisches Speichern.",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Tools"],
+    "defaultPrompt": ["Lies die geöffnete Platine und zeige die noch offenen Verbindungen.", "Plane eine Bottom-Leiterbahn zwischen den von mir genannten Pads.", "Zeige eine Vorschau zum Verschieben und Drehen meiner Bauteile."]
+  }
+}
